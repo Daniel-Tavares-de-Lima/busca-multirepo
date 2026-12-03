@@ -42,7 +42,7 @@ class LeituraDoCorpus(unittest.TestCase):
     def test_classifica_cada_arquivo(self):
         lidos = {a.caminho: a for a in arquivos.listar_arquivos("t/t", str(self.pasta))}
         self.assertEqual(lidos["ok.txt"].texto, "olá mundo\n")
-        self.assertEqual(lidos[os.path.join("sub", "vazio.txt")].texto, "")
+        self.assertEqual(lidos["sub/vazio.txt"].texto, "")
         self.assertEqual(lidos["bin.dat"].motivo, "binário")
         self.assertEqual(lidos["latin1.txt"].motivo, "não UTF-8")
         self.assertNotIn("nao_versionado.txt", lidos)
