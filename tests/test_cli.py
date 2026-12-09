@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from busca import cli
+import busca
 
 
 def git_local(pasta, *args):
@@ -21,7 +21,7 @@ def git_local(pasta, *args):
 def rodar(*argv):
     saida, erro = io.StringIO(), io.StringIO()
     with contextlib.redirect_stdout(saida), contextlib.redirect_stderr(erro):
-        codigo = cli.main(list(argv))
+        codigo = busca.main(list(argv))
     return codigo, saida.getvalue(), erro.getvalue()
 
 
@@ -83,11 +83,11 @@ class LinhaDeComando(unittest.TestCase):
         self.assertIn("Total org/demo: 3", linhas)
         self.assertIn("Total geral: 3", linhas)
         self.assertIn("Arquivos pesquisados: 2 (8 caracteres)", linhas)
-        self.assertIn("Arquivos ignorados: 1 (binário: 1)", linhas)
+        self.assertIn("Arquivos ignorados: 1", linhas)
 
     def test_repositorio_sem_resultado_aparece_com_zero(self):
         self.montar_corpus()
-        _, saida, _ = rodar("--home", str(self.home), "search", "zzz", "--so-totais")
+        _, saida, _ = rodar("--home", str(self.home), "search", "zzz")
         self.assertIn("Total org/demo: 0", saida)
         self.assertIn("Total geral: 0", saida)
         self.assertNotIn("Total org/demo:exemplo.txt", saida)

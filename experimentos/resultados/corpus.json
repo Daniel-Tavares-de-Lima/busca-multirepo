@@ -1,0 +1,30 @@
+{
+  "repositorios": [
+    {
+      "id": "pallets/flask",
+      "url": "https://github.com/pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "arquivos_pesquisados": 231,
+      "arquivos_ignorados": 5,
+      "caracteres": 1447282
+    },
+    {
+      "id": "psf/requests",
+      "url": "https://github.com/psf/requests",
+      "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "arquivos_pesquisados": 124,
+      "arquivos_ignorados": 6,
+      "caracteres": 1547595
+    },
+    {
+      "id": "pallets/click",
+      "url": "https://github.com/pallets/click",
+      "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "arquivos_pesquisados": 177,
+      "arquivos_ignorados": 2,
+      "caracteres": 1562922
+    }
+  ],
+  "total_arquivos": 532,
+  "total_caracteres": 4557799
+}
