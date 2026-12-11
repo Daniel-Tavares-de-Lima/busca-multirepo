@@ -121,4 +121,4 @@ Em `experimentos/resultados/` ficam `serie_m.csv`, `serie_N.csv`, `corpus.json` 
 
 ## O que ficou de fora
 
-Esta versão não implementa algumas funcionalidades. A lista está na seção 9 do relatório.
+Esta versão não implementa algumas funcionalidades, pois não consegui pensar em como implementar da melhor forma. A lista está na seção 9 do relatório.
